@@ -1,0 +1,2348 @@
+[
+ {
+  "page": 1,
+  "name": "隆",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/01_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/113.jpg"
+       },
+       {
+        "file": "img/01_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/115.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/01_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/122.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/01_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/128.jpg"
+       },
+       {
+        "file": "img/01_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/130.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/01_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/137.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/01_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/144.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/01_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/157.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/01_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/164.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/01_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/170.jpg"
+       },
+       {
+        "file": "img/01_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/172.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/01_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/179.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/01_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/186.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/01_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/193.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 2,
+  "name": "本田",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/02_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1109.jpg"
+       },
+       {
+        "file": "img/02_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1111.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/02_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1118.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/02_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1124.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/02_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1131.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/02_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1138.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/02_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1151.jpg"
+       },
+       {
+        "file": "img/02_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1153.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/02_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1160.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/02_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1166.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/02_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1173.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/02_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1180.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/02_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1187.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 3,
+  "name": "布兰卡",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/03_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1204.jpg"
+       },
+       {
+        "file": "img/03_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1206.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/03_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1213.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/03_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1219.jpg"
+       },
+       {
+        "file": "img/03_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1221.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/03_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1228.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/03_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1235.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/03_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1248.jpg"
+       },
+       {
+        "file": "img/03_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1250.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/03_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1257.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/03_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1263.jpg"
+       },
+       {
+        "file": "img/03_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1265.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/03_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1272.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/03_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1279.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/03_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1286.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 4,
+  "name": "古烈",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/04_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1302.jpg"
+       },
+       {
+        "file": "img/04_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1304.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/04_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1311.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/04_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1317.jpg"
+       },
+       {
+        "file": "img/04_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1319.jpg"
+       },
+       {
+        "file": "img/04_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1321.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/04_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1328.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/04_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1335.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/04_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1348.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/04_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1355.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/04_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1361.jpg"
+       },
+       {
+        "file": "img/04_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1363.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/04_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1370.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/04_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1377.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/04_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1384.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 5,
+  "name": "肯",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/05_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1399.jpg"
+       },
+       {
+        "file": "img/05_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1401.jpg"
+       },
+       {
+        "file": "img/05_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1403.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/05_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1410.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/05_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1416.jpg"
+       },
+       {
+        "file": "img/05_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1418.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/05_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1425.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/05_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1432.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/05_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1445.jpg"
+       },
+       {
+        "file": "img/05_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1447.jpg"
+       },
+       {
+        "file": "img/05_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1449.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/05_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1456.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/05_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1462.jpg"
+       },
+       {
+        "file": "img/05_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1464.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/05_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1471.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/05_16.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1478.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/05_17.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1485.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 6,
+  "name": "春丽",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/06_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1501.jpg"
+       },
+       {
+        "file": "img/06_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1503.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/06_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1510.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/06_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1516.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/06_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1523.jpg"
+       },
+       {
+        "file": "img/06_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1525.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/06_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1532.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/06_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1539.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/06_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1552.jpg"
+       },
+       {
+        "file": "img/06_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1554.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/06_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1561.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/06_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1567.jpg"
+       },
+       {
+        "file": "img/06_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1569.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/06_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1576.jpg"
+       },
+       {
+        "file": "img/06_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1578.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/06_16.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1585.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 7,
+  "name": "桑吉尔夫",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/07_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1603.jpg"
+       },
+       {
+        "file": "img/07_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1605.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/07_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1612.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/07_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1618.jpg"
+       },
+       {
+        "file": "img/07_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1620.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/07_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1627.jpg"
+       },
+       {
+        "file": "img/07_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1629.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/07_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1636.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/07_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1649.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/07_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1656.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/07_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1662.jpg"
+       },
+       {
+        "file": "img/07_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1664.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/07_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1671.jpg"
+       },
+       {
+        "file": "img/07_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1673.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/07_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1680.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/07_16.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1687.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 8,
+  "name": "达尔西姆",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/08_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1705.jpg"
+       },
+       {
+        "file": "img/08_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1707.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/08_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1714.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/08_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1720.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/08_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1727.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/08_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1734.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/08_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1747.jpg"
+       },
+       {
+        "file": "img/08_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1749.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/08_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1756.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/08_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1762.jpg"
+       },
+       {
+        "file": "img/08_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1764.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/08_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1771.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/08_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1778.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/08_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1785.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 9,
+  "name": "嘉米",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/09_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1801.jpg"
+       },
+       {
+        "file": "img/09_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1803.jpg"
+       },
+       {
+        "file": "img/09_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1805.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/09_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1812.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/09_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1818.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/09_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1825.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/09_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1832.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/09_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1845.jpg"
+       },
+       {
+        "file": "img/09_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1847.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/09_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1854.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/09_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1860.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/09_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1867.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/09_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1874.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/09_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1881.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 10,
+  "name": "卢克",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/10_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1897.jpg"
+       },
+       {
+        "file": "img/10_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1899.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/10_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1906.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/10_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1912.jpg"
+       },
+       {
+        "file": "img/10_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1914.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/10_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1921.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/10_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1928.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/10_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1941.jpg"
+       },
+       {
+        "file": "img/10_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1943.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/10_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1950.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/10_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1956.jpg"
+       },
+       {
+        "file": "img/10_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1958.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/10_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1965.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/10_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1972.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/10_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1979.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 11,
+  "name": "杰米",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/11_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1995.jpg"
+       },
+       {
+        "file": "img/11_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/1997.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/11_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11004.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/11_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11010.jpg"
+       },
+       {
+        "file": "img/11_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11012.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/11_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11019.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/11_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11026.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/11_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11039.jpg"
+       },
+       {
+        "file": "img/11_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11041.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/11_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11048.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/11_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11054.jpg"
+       },
+       {
+        "file": "img/11_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11056.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/11_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11063.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/11_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11070.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/11_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11077.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 12,
+  "name": "曼侬",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/12_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11093.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/12_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11100.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/12_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11106.jpg"
+       },
+       {
+        "file": "img/12_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11108.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/12_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11115.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/12_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11122.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/12_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11135.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/12_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11142.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/12_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11148.jpg"
+       },
+       {
+        "file": "img/12_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11150.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/12_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11157.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/12_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11164.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/12_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11171.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 13,
+  "name": "金伯莉",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/13_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11188.jpg"
+       },
+       {
+        "file": "img/13_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11190.jpg"
+       },
+       {
+        "file": "img/13_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11192.jpg"
+       },
+       {
+        "file": "img/13_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11194.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/13_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11201.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/13_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11207.jpg"
+       },
+       {
+        "file": "img/13_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11209.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/13_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11216.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/13_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11223.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/13_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11236.jpg"
+       },
+       {
+        "file": "img/13_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11238.jpg"
+       },
+       {
+        "file": "img/13_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11240.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/13_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11247.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/13_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11253.jpg"
+       },
+       {
+        "file": "img/13_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11255.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/13_16.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11262.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/13_17.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11269.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/13_18.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11276.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 14,
+  "name": "玛丽莎",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/14_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11293.jpg"
+       },
+       {
+        "file": "img/14_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11295.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/14_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11302.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/14_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11308.jpg"
+       },
+       {
+        "file": "img/14_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11310.jpg"
+       },
+       {
+        "file": "img/14_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11312.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/14_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11319.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/14_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11326.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/14_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11339.jpg"
+       },
+       {
+        "file": "img/14_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11341.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/14_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11348.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/14_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11354.jpg"
+       },
+       {
+        "file": "img/14_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11356.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/14_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11363.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/14_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11370.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/14_16.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11377.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 15,
+  "name": "莉莉",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/15_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11393.jpg"
+       },
+       {
+        "file": "img/15_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11395.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/15_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11402.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/15_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11408.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/15_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11415.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/15_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11422.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/15_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11435.jpg"
+       },
+       {
+        "file": "img/15_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11437.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/15_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11444.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/15_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11450.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/15_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11457.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/15_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11464.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/15_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11471.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 16,
+  "name": "JP",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/16_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11487.jpg"
+       },
+       {
+        "file": "img/16_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11489.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/16_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11496.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/16_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11502.jpg"
+       },
+       {
+        "file": "img/16_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11504.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/16_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11511.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/16_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11518.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/16_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11531.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/16_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11538.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/16_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11544.jpg"
+       },
+       {
+        "file": "img/16_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11546.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/16_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11553.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/16_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11560.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/16_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11567.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 17,
+  "name": "韩蛛俐",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/17_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11584.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/17_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11591.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/17_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11597.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/17_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11604.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/17_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11611.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/17_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11624.jpg"
+       },
+       {
+        "file": "img/17_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11626.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/17_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11633.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/17_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11639.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/17_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11646.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/17_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11653.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/17_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11660.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "page": 18,
+  "name": "迪·杰",
+  "modes": [
+   {
+    "mode": "经典（搓招）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/18_01.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11677.jpg"
+       },
+       {
+        "file": "img/18_02.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11679.jpg"
+       },
+       {
+        "file": "img/18_03.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11681.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/18_04.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11688.jpg"
+       },
+       {
+        "file": "img/18_05.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11690.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/18_06.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11696.jpg"
+       },
+       {
+        "file": "img/18_07.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11698.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/18_08.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11705.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/18_09.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11712.jpg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "现代（简易）",
+    "groups": [
+     {
+      "cat": "必杀技",
+      "images": [
+       {
+        "file": "img/18_10.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11725.jpg"
+       },
+       {
+        "file": "img/18_11.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11727.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "超必杀技",
+      "images": [
+       {
+        "file": "img/18_12.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11734.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "特殊技",
+      "images": [
+       {
+        "file": "img/18_13.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11740.jpg"
+       },
+       {
+        "file": "img/18_14.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11742.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "普通摔投",
+      "images": [
+       {
+        "file": "img/18_15.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11749.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "通用招式",
+      "images": [
+       {
+        "file": "img/18_16.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11756.jpg"
+       }
+      ]
+     },
+     {
+      "cat": "辅助连招",
+      "images": [
+       {
+        "file": "img/18_17.jpg",
+        "src": "https://img1.gamersky.com/image2023/06/20230602_xdj_187_1/11763.jpg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

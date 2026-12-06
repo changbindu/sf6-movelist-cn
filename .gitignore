@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+sf6-movelist.html
+sf6-movelist-1p.html
+thumbs/
