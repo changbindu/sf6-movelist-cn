@@ -179,7 +179,10 @@ _BODY = """
     <p class="g-lead">@@DRIVE_LEAD@@</p>
     <div class="drive-grid">
       <div>
-        <div class="gauge"><i></i><i></i><i></i><i class="off"></i><i class="off"></i><i class="off"></i></div>
+        <div class="hud-pair">
+          <figure><img src="hud/drive.jpg" alt="斗气槽位置"><figcaption><b>斗气槽</b><br>血条下方 · 6 格</figcaption></figure>
+          <figure><img src="hud/sa.jpg" alt="SA 槽位置"><figcaption><b>SA 槽</b><br>屏幕底部 · 亮几格＝几级</figcaption></figure>
+        </div>
 @@DRIVE_LEFT@@
       </div>
       <div>
@@ -257,13 +260,13 @@ def modes_html():
   <div class="mode-list">
     <h3>两种模式</h3>
     <ul>
-      <li><b>现代（Modern）</b>：Y 轻 / B 中 / A 重；X 必杀；R 斗气招架，L 斗气迸放。
+      <li><b>现代（Modern）</b>：Y 轻 / B 中 / A 重；X 必杀；ZL 投技 / 拆投；ZR 辅助（+攻击键）；L 斗气迸放，R 斗气招架。
         <ul>
-          <li>普通技：Y / B / A 单按是轻 / 中 / 重攻击；连按同一键，次数不同会继续出普通技（部分角色接成连段）。</li>
-          <li>必杀技：方向 + X（即 SP）。N＝飞行道具类（如波动拳）、→＝突进类、↓＝对空升龙类、←＝牵制类（具体因角色而异，见各角色页「现代」栏）。</li>
-          <li>超必杀：方向 + X + A（SP+重），方向不同对应 SA1–SA3。</li>
-          <li>辅助连招：按住 ZR（即 AUTO）再连按 Y / B / A；按的次数不同，出的辅助连招也不同（具体见角色页「辅助连招」）。例：ZR+轻▶轻＝按住 ZR 按 Y 2 次。单按 ZR 不会出招。</li>
-          <li>其他：Y+B 投技 / 拆投；ZR+X OD 必杀；→→ 斗气冲锋；→+L 斗气反击。</li>
+          <li><b class="subkey">普通技</b>：Y / B / A 单按是轻 / 中 / 重攻击；连按同一键，次数不同会继续出普通技（部分角色接成连段）；不同键按顺序也可能是角色的固有连段（如轻▶中），具体见角色页。</li>
+          <li><b class="subkey">必杀技</b>：方向（含 N）+ X（即 SP）；N＝飞行道具类（如波动拳）、→＝突进类、↓＝对空升龙类、←＝牵制类（具体因角色而异，见各角色页「现代」栏）。</li>
+          <li><b class="subkey">超必杀</b>：方向（含 N）+ X + A（SP+重）；多数角色 N / →＝SA1、←＝SA2、↓＝SA3（蓄力角色见角色页）。SA1 / SA2 / SA3 是三种不同的超必杀，消耗分别为 1 / 2 / 3 格，动作、判定、性能和连段用法各不相同；SA1 通常更好接连段，SA2 常有特殊用途，SA3 多为高伤害收尾，按局面选择。</li>
+          <li><b class="subkey">辅助连招</b>：按住 ZR（即 AUTO）再连按 Y / B / A；按的次数不同，出的辅助连招也不同（具体见角色页「辅助连招」）。例：ZR+轻▶轻＝按住 ZR 按 Y 2 次。单按 ZR 不会出招。</li>
+          <li><b class="subkey">其他</b>：ZL（或 Y+B）投技 / 拆投；ZR+X OD 必杀；→→ 斗气冲锋；→+L 斗气反击。</li>
           <li>优点：不用记指令、上手快，新手推荐。</li>
           <li>缺点：部分招式无法使用，必杀伤害约打 9 折，连段上限较低。</li>
         </ul>

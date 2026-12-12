@@ -395,6 +395,7 @@ body{font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHe
 .mode-list ul ul li{position:relative;padding-left:4mm;margin-bottom:.9mm;color:#6a587f}
 .mode-list ul ul li::before{position:absolute;left:1.2mm;content:"·";color:var(--magenta);font-weight:bold}
 .mode-list b{color:var(--magenta)}
+.mode-list b.subkey{color:var(--purple);font-weight:700}
 .keycircle{display:inline-flex;align-items:center;justify-content:center;width:3.4mm;height:3.4mm;border:.25mm solid currentColor;border-radius:50%;font-size:.78em;line-height:1;vertical-align:-.25mm;letter-spacing:0}
 .mode-explain{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
 .mcard{border:.3mm solid #e4d9f0;border-top:1.1mm solid var(--magenta);border-radius:.8mm;
@@ -423,12 +424,14 @@ body{font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHe
 .drive-grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
 .drive-grid p{margin:0 0 1.2mm;font-size:7.3pt;line-height:1.5;color:#4b3d5c}
 .drive-grid b{color:var(--magenta);margin-right:1.2mm}
+.hud-pair{display:grid;grid-template-columns:1fr 1fr;gap:2.6mm;margin:0 0 2.2mm}
+.hud-pair figure{margin:0}
+.hud-pair img{display:block;width:100%;border:.25mm solid #e4d9f0;border-radius:.6mm}
+.hud-pair figcaption{margin-top:.7mm;font-size:6.3pt;line-height:1.35;color:#6a587f}
+.hud-pair b{color:var(--magenta)}
 .g-box{border:.3mm solid #e4d9f0;border-radius:1mm;padding:2.2mm 3mm;background:#fff}
 .g-box b{color:var(--magenta)}
 .g-note{color:#8b7c9e!important;font-size:6.7pt!important}
-.gauge{display:flex;gap:.7mm;margin:.5mm 0 2mm}
-.gauge i{flex:1;height:3.2mm;background:#38d17a;border-radius:.3mm}
-.gauge i.off{background:#e8e1f0}
 .g-h{margin:2.5mm 0 1.8mm;font-size:11pt;color:var(--purple);letter-spacing:.1em;
   border-bottom:.5mm solid var(--purple);padding-bottom:1.2mm}
 .gwrap{zoom:var(--gz,1)}
@@ -590,9 +593,7 @@ def toc_html(total):
     out.append(f"""
 <div class="legend">
   <h3>阅读说明</h3>
-  <p><b>Nintendo Switch 2 · 经典：</b><b>Y</b> 轻拳 · <b>X</b> 中拳 · <b>R</b> 重拳 · <b>B</b> 轻脚 · <b>A</b> 中脚 · <b>ZR</b> 重脚；中拳+中脚＝<b>ZL</b> 斗气招架，重拳+重脚＝<b>L</b> 斗气迸放。</p>
-  <p><b>Nintendo Switch 2 · 现代：</b><b>Y</b> 轻 · <b>B</b> 中 · <b>A</b> 重 · <b>X</b> 必杀 · <b>ZR</b> 辅助（+攻击键）；<b>L</b> 斗气迸放 · <b>R</b> 斗气招架。</p>
-  <p><b>记号：</b>方向箭头按顺序输入；<b>+</b>＝同时按；<b>▶</b>＝连段；<b>或者</b>＝二选一；<b>N</b>＝摇杆回中；<b>←蓄</b>＝蓄力；<b>P</b>（Punch）／<b>K</b>（Kick）＝拳(Y/X/R)／脚(B/A/ZR)；<b>SP</b>（Special）＝现代必杀键；<b>任意</b>＝任意攻击键；<b>↻</b>＝整圈；<b>—</b>＝无简易输入；<b>◆</b>＝斗气消耗（<b>0.5</b> 半格，<b>持续</b> 按住消耗）；<b>SA</b>（Super Art）＝超必杀等级。</p>
+  <p><b>记号：</b>方向箭头按顺序输入；<b>+</b>＝同时按；<b>▶</b>＝连段；<b>或者</b>＝二选一；<b>N</b>＝摇杆回中（不输入方向）；<b>←蓄</b>＝蓄力；<b>P</b>（Punch）／<b>K</b>（Kick）＝拳(Y/X/R)／脚(B/A/ZR)；<b>SP</b>（Special）＝现代必杀键；<b>任意</b>＝任意攻击键；<b>↻</b>＝整圈；<b>—</b>＝无简易输入；<b>◆</b>＝斗气消耗（<b>0.5</b> 半格，<b>持续</b> 按住消耗）；<b>SA</b>（Super Art）＝超必杀等级。</p>
 </div>""")
     out.append("</section>")
     return "".join(out)

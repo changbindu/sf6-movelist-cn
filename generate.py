@@ -507,6 +507,7 @@ body{
 .mode-list ul ul li{position:relative;padding-left:4mm;margin-bottom:.9mm;color:#6a587f}
 .mode-list ul ul li::before{position:absolute;left:1.2mm;content:"·";color:var(--magenta);font-weight:bold}
 .mode-list b{color:var(--magenta)}
+.mode-list b.subkey{color:var(--purple);font-weight:700}
 .keycircle{display:inline-flex;align-items:center;justify-content:center;width:3.4mm;height:3.4mm;border:.25mm solid currentColor;border-radius:50%;font-size:.78em;line-height:1;vertical-align:-.25mm;letter-spacing:0}
 .mode-explain{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
 .mcard{border:.3mm solid #e4d9f0;border-top:1.1mm solid var(--magenta);border-radius:.8mm;
@@ -543,9 +544,11 @@ body{
 .drive-grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
 .drive-grid p{margin:0 0 1.2mm;font-size:7.3pt;line-height:1.5;color:#4b3d5c}
 .drive-grid b{color:var(--magenta);margin-right:1.2mm}
-.gauge{display:flex;gap:.7mm;margin:.5mm 0 2mm}
-.gauge i{flex:1;height:3.2mm;background:#38d17a;border-radius:.3mm}
-.gauge i.off{background:#e8e1f0}
+.hud-pair{display:grid;grid-template-columns:1fr 1fr;gap:2.6mm;margin:0 0 2.2mm}
+.hud-pair figure{margin:0}
+.hud-pair img{display:block;width:100%;border:.25mm solid #e4d9f0;border-radius:.6mm}
+.hud-pair figcaption{margin-top:.7mm;font-size:6.3pt;line-height:1.35;color:#6a587f}
+.hud-pair b{color:var(--magenta)}
 .g-h{margin:2.5mm 0 1.8mm;font-size:11pt;color:var(--purple);letter-spacing:.1em;
   border-bottom:.5mm solid var(--purple);padding-bottom:1.2mm}
 .gwrap{zoom:var(--gz,1)}
