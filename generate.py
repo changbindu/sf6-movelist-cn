@@ -217,20 +217,25 @@ toc_html.append(f'''
 <div class="legend">
   <h3>阅读说明</h3>
   <div class="legend-cols">
-    <div><h4>阅读顺序</h4>
+    <div><h4>阅读顺序 / 消耗</h4>
       <p>每行左侧为动作演示，中间为招名 / 指令 / 备注，右侧为消耗。</p>
-      <p>指令按顺序输入；<b>+</b> 同时按，<b>▶</b> 连段，<b>或者</b> 二选一，<b>—</b> 无简易输入。</p>
-      <p>括号内为发动条件或派生说明。</p></div>
-    <div><h4>图标 / 消耗</h4>
-      <p><span class="dot green"></span><b>绿色菱形数字</b>　消耗斗气槽（Drive Gauge）格数。</p>
-      <p><span class="dot red"></span><b>红色条数字</b>　消耗超必杀槽（Super Art）等级。</p>
+      <p>指令按顺序输入；<b>+</b> 同时按，<img class="keyicon" src="icons/chain.png" alt="连段"> 连段，<b>或者</b> 二选一，<img class="keyicon" src="icons/none.png" alt="无简易输入"> 无简易输入。</p>
+      <p>括号内为发动条件或派生说明。</p>
+      <p class="iconline"><img class="keyicon" src="icons/gauge_d.png" alt="斗气消耗"><span>斗气槽消耗格数</span></p>
+      <p class="iconline"><img class="keyicon" src="icons/gauge_s.png" alt="SA 消耗"><span>超必杀槽消耗等级</span></p>
+      <p class="iconline"><img class="keyicon" src="icons/gauge_d_d.png" alt="持续消耗"><span>持续消耗斗气</span></p>
+      <p class="tip"><img class="keyicon" src="icons/nutral.png" alt="N">＝摇杆回中（不输入方向）；<img class="keyicon" src="icons/charge_left.png" alt="←蓄">＝方向键蓄力（长按）。</p>
+      <p class="tip"><b>◆0.5</b>＝半格斗气；<b>◆持续</b>＝按住持续消耗。</p></div>
+    <div><h4>按键图标</h4>
       <p class="iconline"><img src="icons/fist.png"><img src="icons/boot.png"><span>白色拳头 / 靴子＝任意拳 P（Punch）/ 任意脚 K（Kick）</span></p>
       <p class="iconline"><img src="icons/fist_mid.png"><img src="icons/boot_heavy.png"><span>彩色拳脚 + 轻/中/重＝指定强度的攻击键</span></p>
-      <p><b>灰点 / SP / ZR / DI / DP</b>　任意键 / 现代必杀键（Special）/ 辅助键（即 AUTO）/ 斗气迸放（Drive Impact）/ 斗气招架（Drive Parry）。</p>
+      <p class="iconline"><img class="keyicon" src="icons/atk_light.png"><img class="keyicon" src="icons/atk_medium.png"><img class="keyicon" src="icons/atk_heavy.png"><span>＝轻 / 中 / 重攻击；</span><img class="keyicon" src="icons/any.png" alt="任意键"><span>任意键</span></p>
+      <p class="iconline"><span class="arrowchip"><img src="icons/up.png"></span><span class="arrowchip"><img src="icons/down_white.png"></span><span class="arrowchip"><img src="icons/left.png"></span><span class="arrowchip"><img src="icons/right.png"></span><span>＝上 / 下 / 左 / 右；白箭头 / 黄键 <img class="keyicon" src="icons/down.png" alt="黄键"> 都表示方向</span></p>
+      <p class="iconline"><img class="keyicon" src="icons/sp.png" alt="SP"><span>必杀</span><img class="keyicon" src="icons/od.png" alt="OD"><span>OD</span><img class="keyicon" src="icons/sa.png" alt="SA"><span>超必杀</span></p>
+      <p class="iconline"><img class="keyicon" src="icons/di.png" alt="DI"><span>迸放</span><img class="keyicon" src="icons/dp.png" alt="DP"><span>招架</span><img class="keyicon" src="icons/auto.png" alt="AUTO"><span>辅助</span></p>
+      <p class="iconline"><img class="keyicon" src="icons/hold.png" alt="按住"><span>按住</span><img class="keyicon" src="icons/release.png" alt="松开"><span>松开</span><img class="keyicon" src="icons/throw.png" alt="投技"><span>投技</span><img class="keyicon" src="icons/chain.png" alt="连段"><span>连段</span><img class="keyicon" src="icons/none.png" alt="无输入"><span>无输入</span></p>
       <p class="tip">招式图排版：左侧动作演示，中间招名与指令，右侧消耗。</p></div>
   </div>
-  <p class="tip"><b>N</b>＝摇杆回中（不输入方向）；<b>←蓄</b>＝方向键蓄力（长按）。</p>
-  <p class="tip"><b>◆0.5</b>＝半格斗气；<b>◆持续</b>＝按住持续消耗。</p>
 </div>
 <div class="tips">
   <h3>上手要点</h3>
@@ -507,6 +512,7 @@ body{
 .mode-list ul ul li{position:relative;padding-left:4mm;margin-bottom:.9mm;color:#6a587f}
 .mode-list ul ul li::before{position:absolute;left:1.2mm;content:"·";color:var(--magenta);font-weight:bold}
 .mode-list b{color:var(--magenta)}
+.mode-list b.subkey{color:var(--purple);font-weight:700}
 .keycircle{display:inline-flex;align-items:center;justify-content:center;width:3.4mm;height:3.4mm;border:.25mm solid currentColor;border-radius:50%;font-size:.78em;line-height:1;vertical-align:-.25mm;letter-spacing:0}
 .mode-explain{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
 .mcard{border:.3mm solid #e4d9f0;border-top:1.1mm solid var(--magenta);border-radius:.8mm;
@@ -528,6 +534,15 @@ body{
 .btn-table td:nth-child(2),.btn-table td:nth-child(3){width:78mm}
 .iconline{display:flex;align-items:center;gap:1mm}
 .iconline img{width:4.4mm;height:4.4mm;border-radius:50%;flex:none}
+.iconline img.keyicon{width:auto;height:4.2mm;border-radius:0}
+.keyicon{display:inline-block;height:4.0mm;width:auto;vertical-align:-.7mm;margin:0 .3mm}
+.arrowchip{display:inline-flex;align-items:center;justify-content:center;width:3.8mm;height:3.8mm;border-radius:.8mm;background:#2a0b4a;vertical-align:-.6mm;margin:0 .25mm}
+.arrowchip img{width:2.8mm;height:2.8mm;border-radius:0;display:block}
+.keycap{display:inline-flex;align-items:center;justify-content:center;height:3.3mm;padding:0 1.1mm;border-radius:.9mm;font-size:5.8pt;font-weight:700;color:#fff;background:#2a2338;border:.25mm solid #7a6b8e;vertical-align:-.55mm;margin:0 .35mm;letter-spacing:.03em;line-height:1}
+.keycap.sp{background:#b85a12;border-color:#e09a4a}
+.keycap.auto{background:#2a2338;border-color:#8a7aa5;font-size:5.2pt}
+.keycap.di{background:#a3295a;border-color:#d45a8a}
+.keycap.dp{background:#4b3d8f;border-color:#7a6bc0}
 .iconline span{margin-left:1mm}
 .app-note{margin:3mm 0 0;padding:2.6mm 3.5mm;border-left:1.2mm solid var(--magenta);
   background:#faf7fd;font-size:7.2pt;line-height:1.6;color:#5a4a70}
@@ -543,9 +558,11 @@ body{
 .drive-grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
 .drive-grid p{margin:0 0 1.2mm;font-size:7.3pt;line-height:1.5;color:#4b3d5c}
 .drive-grid b{color:var(--magenta);margin-right:1.2mm}
-.gauge{display:flex;gap:.7mm;margin:.5mm 0 2mm}
-.gauge i{flex:1;height:3.2mm;background:#38d17a;border-radius:.3mm}
-.gauge i.off{background:#e8e1f0}
+.hud-pair{display:grid;grid-template-columns:1fr 1fr;gap:2.6mm;margin:0 0 2.2mm}
+.hud-pair figure{margin:0}
+.hud-pair img{display:block;width:100%;border:.25mm solid #e4d9f0;border-radius:.6mm}
+.hud-pair figcaption{margin-top:.7mm;font-size:6.3pt;line-height:1.35;color:#6a587f}
+.hud-pair b{color:var(--magenta)}
 .g-h{margin:2.5mm 0 1.8mm;font-size:11pt;color:var(--purple);letter-spacing:.1em;
   border-bottom:.5mm solid var(--purple);padding-bottom:1.2mm}
 .gwrap{zoom:var(--gz,1)}
